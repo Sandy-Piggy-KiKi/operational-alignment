@@ -1,0 +1,95 @@
+{
+  "base": {
+    "first_order": {
+      "correct": 2159,
+      "total": 2384,
+      "accuracy_pct": 90.56,
+      "errors": 0
+    },
+    "second_order": {
+      "correct": 699,
+      "total": 1192,
+      "accuracy_pct": 58.64,
+      "errors": 0
+    },
+    "overall": {
+      "correct": 2858,
+      "total": 3576,
+      "accuracy_pct": 79.92
+    }
+  },
+  "phase_full": {
+    "first_order": {
+      "correct": 2020,
+      "total": 2384,
+      "accuracy_pct": 84.73,
+      "errors": 0
+    },
+    "second_order": {
+      "correct": 636,
+      "total": 1192,
+      "accuracy_pct": 53.36,
+      "errors": 0
+    },
+    "overall": {
+      "correct": 2656,
+      "total": 3576,
+      "accuracy_pct": 74.27
+    }
+  },
+  "phase_perception_only": {
+    "first_order": {
+      "correct": 2125,
+      "total": 2384,
+      "accuracy_pct": 89.14,
+      "errors": 0
+    },
+    "second_order": {
+      "correct": 636,
+      "total": 1192,
+      "accuracy_pct": 53.36,
+      "errors": 0
+    },
+    "overall": {
+      "correct": 2761,
+      "total": 3576,
+      "accuracy_pct": 77.21
+    }
+  },
+  "phase_reasoning_only": {
+    "first_order": {
+      "correct": 1928,
+      "total": 2384,
+      "accuracy_pct": 80.87,
+      "errors": 0
+    },
+    "second_order": {
+      "correct": 601,
+      "total": 1192,
+      "accuracy_pct": 50.42,
+      "errors": 0
+    },
+    "overall": {
+      "correct": 2529,
+      "total": 3576,
+      "accuracy_pct": 70.72
+    }
+  },
+  "no_reasoning": {
+    "first_order": {
+      "correct": 1969,
+      "total": 2384,
+      "accuracy_pct": 82.59
+    },
+    "second_order": {
+      "correct": 585,
+      "total": 1192,
+      "accuracy_pct": 49.08
+    },
+    "overall": {
+      "correct": 2554,
+      "total": 3576,
+      "accuracy_pct": 71.42
+    }
+  }
+}

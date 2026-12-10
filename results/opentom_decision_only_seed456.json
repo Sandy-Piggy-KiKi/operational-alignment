@@ -1,0 +1,25 @@
+{
+  "condition": "decision_only",
+  "seed": 456,
+  "model_name": "decision_only_seed456",
+  "use_4bit": true,
+  "quantization": "bitsandbytes NF4 + double_quant, bfloat16 compute",
+  "max_new_tokens": 50,
+  "first_order": {
+    "correct": 1879,
+    "total": 2384,
+    "accuracy_pct": 78.82,
+    "errors": 0
+  },
+  "second_order": {
+    "correct": 360,
+    "total": 1192,
+    "accuracy_pct": 30.2,
+    "errors": 0
+  },
+  "overall": {
+    "correct": 2239,
+    "total": 3576,
+    "accuracy_pct": 62.61
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "models": [
+    "base",
+    "perception_only",
+    "reasoning_only"
+  ],
+  "accuracy_by_order": {
+    "O0": {
+      "base": 0.49583333333333335,
+      "perception_only": 0.49583333333333335,
+      "reasoning_only": 0.5041666666666667
+    },
+    "O1": {
+      "base": 0.475,
+      "perception_only": 0.4791666666666667,
+      "reasoning_only": 0.4708333333333333
+    },
+    "O2": {
+      "base": 0.3875,
+      "perception_only": 0.37083333333333335,
+      "reasoning_only": 0.37083333333333335
+    },
+    "O3": {
+      "base": 0.42083333333333334,
+      "perception_only": 0.45,
+      "reasoning_only": 0.4125
+    },
+    "O4": {
+      "base": 0.42083333333333334,
+      "perception_only": 0.43333333333333335,
+      "reasoning_only": 0.4041666666666667
+    }
+  },
+  "avg_prob_correct_by_order": {
+    "O0": {
+      "base": 0.09083257558121205,
+      "perception_only": 0.10685201379594975,
+      "reasoning_only": 0.10968630109102435
+    },
+    "O1": {
+      "base": 0.09376939562451116,
+      "perception_only": 0.11229871939106552,
+      "reasoning_only": 0.1085561860587547
+    },
+    "O2": {
+      "base": 0.13793556233332757,
+      "perception_only": 0.147905339007262,
+      "reasoning_only": 0.1464735917690541
+    },
+    "O3": {
+      "base": 0.17869487095698575,
+      "perception_only": 0.18866404932898936,
+      "reasoning_only": 0.18307724535524278
+    },
+    "O4": {
+      "base": 0.20196473482405702,
+      "perception_only": 0.21296999288498958,
+      "reasoning_only": 0.20219413646815446
+    }
+  },
+  "avg_rank_by_order": {
+    "O0": {
+      "base": 2.408333333333333,
+      "perception_only": 2.4,
+      "reasoning_only": 2.375
+    },
+    "O1": {
+      "base": 3.1166666666666667,
+      "perception_only": 3.029166666666667,
+      "reasoning_only": 3.0416666666666665
+    },
+    "O2": {
+      "base": 3.4458333333333333,
+      "perception_only": 3.4291666666666667,
+      "reasoning_only": 3.5083333333333333
+    },
+    "O3": {
+      "base": 3.408333333333333,
+      "perception_only": 3.4166666666666665,
+      "reasoning_only": 3.5208333333333335
+    },
+    "O4": {
+      "base": 3.433333333333333,
+      "perception_only": 3.4,
+      "reasoning_only": 3.441666666666667
+    }
+  }
+}

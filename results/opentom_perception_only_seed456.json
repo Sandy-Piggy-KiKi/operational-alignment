@@ -1,0 +1,25 @@
+{
+  "condition": "perception_only",
+  "seed": 456,
+  "model_name": "perception_only_seed456",
+  "use_4bit": true,
+  "quantization": "bitsandbytes NF4 + double_quant, bfloat16 compute",
+  "max_new_tokens": 50,
+  "first_order": {
+    "correct": 2075,
+    "total": 2384,
+    "accuracy_pct": 87.04,
+    "errors": 0
+  },
+  "second_order": {
+    "correct": 613,
+    "total": 1192,
+    "accuracy_pct": 51.43,
+    "errors": 0
+  },
+  "overall": {
+    "correct": 2688,
+    "total": 3576,
+    "accuracy_pct": 75.17
+  }
+}
